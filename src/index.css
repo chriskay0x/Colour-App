@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.App {
+    height: 100vh;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.square{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+input[type="text"] {
+    width: 400px;
+    padding: .25rem;
+    font-size: 1.5rem;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+button {
+    padding: .7rem;
+    font-size: 1.3rem;
+}
